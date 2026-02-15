@@ -18,7 +18,7 @@ The goal is to navigate a $4 \times 4$ Gridworld from a starting state to a goal
 The MCTS agent executes the following four phases for every decision step:
 
 1.  **Selection:** The algorithm traverses the current tree from the root to a leaf node using the **UCB1** formula:
-    $$ \text{UCB}(s, a) = Q(s, a) + c \sqrt{\frac{\ln N(s)}{N(s, a)}} $$
+    $$\text{UCB}(s, a) = Q(s, a) + c \sqrt{\frac{\ln N(s)}{N(s, a)}}$$
     where $c$ is the exploration constant.
 
 2.  **Expansion:** If the selected node represents a non-terminal state and has unvisited children, a new child node is added to the tree.
